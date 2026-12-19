@@ -1,0 +1,5 @@
+model-api/*.keras
+model-api/.venv/
+model-api/__pycache__/
+*.log
+.env

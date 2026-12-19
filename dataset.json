@@ -1,0 +1,18 @@
+{
+  "team": "NeuroLink AI · Student research team",
+  "source": "NeuroLink AI MRI development dataset: 5,329 images; grouped split of 4,251 training and 1,078 validation examples. Patient-level independence not verified. The pictured sample is an unrelated unlabelled viewer example.",
+  "labels": {
+    "Glioma": "1,400 images in the development collection.",
+    "Meningioma": "1,286 images in the development collection.",
+    "No tumour": "1,281 images in the development collection (dataset label, not a medical diagnosis).",
+    "Pituitary": "1,362 images in the development collection.",
+    "Unlabelled": "Viewer sample from Matplotlib; not part of the validated training split."
+  },
+  "images": [
+    {
+      "label": "Unlabelled",
+      "path": "sample.png",
+      "caption": "Sagittal MRI · 256 × 256"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "illustrative": false,
+  "source": "NeuroLink AI recorded development-validation metrics (1,078 images). Not independent patient-level testing.",
+  "class_order": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "models": [
+    {
+      "name": "NeuroLink-CNN V1",
+      "validation_accuracy": 0.7885,
+      "validation_loss": 0.5712
+    },
+    {
+      "name": "NeuroLink-CNN V2",
+      "validation_accuracy": 0.6067,
+      "validation_loss": 1.0642
+    },
+    {
+      "name": "NeuroLink-CNN V3",
+      "validation_accuracy": 0.7978,
+      "validation_loss": 0.5474,
+      "demo_model": true
+    },
+    {
+      "name": "NeuroLink-CNN V4",
+      "validation_accuracy": 0.7328,
+      "validation_loss": 0.7324,
+      "note": "Brightness augmentation, standard validation"
+    }
+  ],
+  "note": "No synthetic training curves, confusion matrices, or independent clinical performance claims."
+}

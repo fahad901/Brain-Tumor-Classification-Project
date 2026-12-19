@@ -1,0 +1,3 @@
+<FilesMatch "\.(sql|log|env|bak)$">
+Require all denied
+</FilesMatch>

@@ -1,0 +1,384 @@
+/* Change the palette here. Components share these values. */
+:root {
+  color-scheme: dark;
+  --bg: #090f1e;
+  --panel: #101a2e;
+  --text: #f2f6ff;
+  --soft: #a8b6ce;
+  --line: #263550;
+  --blue: #9abaff;
+  --mint: #83e2cb;
+  --ink: #09152d;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f7fc;
+  --panel: white;
+  --text: #16223a;
+  --soft: #455878;
+  --line: #cbd7e8;
+  --blue: #284fb4;
+  --mint: #097866;
+  --ink: white;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px/1.6 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+.wrap {
+  width: min(1160px, 91%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+nav,
+.brand,
+.links,
+.actions,
+figcaption {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+nav {
+  min-height: 82px;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  background: none;
+  border: 0;
+}
+a:hover,
+button:hover,
+em,
+.card a {
+  color: var(--blue);
+}
+.brand {
+  margin-right: auto;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+  gap: 12px;
+}
+.mark {
+  width: 26px;
+  height: 28px;
+  border: 2px solid var(--blue);
+  border-radius: 60% 40%;
+  transform: rotate(38deg);
+  position: relative;
+}
+.mark:before,
+.mark:after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border: 2px solid var(--mint);
+  border-radius: inherit;
+  transform: rotate(95deg);
+}
+.mark:after {
+  inset: 8px;
+  background: var(--text);
+  border: 0;
+}
+.links {
+  gap: 26px;
+  font-size: 14px;
+  color: var(--soft);
+}
+[aria-current] {
+  color: var(--text);
+  box-shadow: 0 3px var(--blue);
+}
+.btn,
+.icon,
+select {
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px 18px;
+  background: var(--panel);
+  color: var(--text);
+}
+.icon {
+  font-size: 22px;
+  padding: 3px 10px;
+}
+.primary {
+  background: var(--blue);
+  color: var(--ink);
+  border-color: transparent;
+}
+.btn:hover,
+.features a:hover {
+  border-color: var(--mint);
+  transform: translateY(-2px);
+}
+.primary:hover {
+  background: var(--mint);
+  color: var(--ink);
+}
+/* Overview */
+.hero,
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.hero {
+  padding: 42px 0 52px;
+}
+.kicker,
+b,
+figcaption {
+  font:
+    600 12px/1.6 Consolas,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  color: var(--mint);
+}
+h1,
+h2,
+h3 {
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  font-weight: 550;
+  margin: 16px 0;
+}
+h1 {
+  font-size: clamp(38px, 5vw, 68px);
+}
+.hero h1 {
+  font-size: clamp(40px, 5.85vw, 80px);
+  letter-spacing: -0.065em;
+}
+em {
+  font-style: normal;
+}
+p,
+small,
+footer,
+.muted {
+  color: var(--soft);
+}
+.hero p,
+.lead {
+  font-size: 19px;
+  max-width: 47ch;
+}
+.actions {
+  margin: 30px 0 12px;
+  flex-wrap: wrap;
+}
+.actions .btn {
+  padding: 13px 20px;
+}
+.brain {
+  margin: 0;
+  background: radial-gradient(ellipse, #5383ff26, transparent 70%);
+  position: relative;
+}
+#brain {
+  width: 100%;
+  cursor: grab;
+  touch-action: pan-y;
+  background: repeating-radial-gradient(
+    circle,
+    #789fff20 0 1px,
+    transparent 1px 17%
+  );
+}
+figcaption {
+  justify-content: space-between;
+  color: var(--soft);
+  font-size: 11px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.features a,
+.box,
+.card,
+details {
+  background: var(--panel);
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  min-width: 0;
+}
+.features p,
+.box p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+footer.wrap {
+  margin-top: 64px;
+  border-top: 1px solid var(--line);
+  padding: 24px 0;
+  font-size: 13px;
+}
+/* Research, performance and accounts */
+main {
+  min-height: 69vh;
+}
+main > .kicker {
+  margin-top: 56px;
+}
+.split {
+  align-items: start;
+  margin: 32px 0;
+}
+details {
+  padding: 16px;
+  margin: 10px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.box,
+.scroll {
+  overflow: auto;
+}
+.box img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 12px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+td button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  color: var(--text);
+}
+.notice {
+  border-left: 3px solid var(--mint);
+  background: var(--panel);
+  padding: 12px 18px;
+  margin: 24px 0;
+}
+.card {
+  max-width: 440px;
+  margin: 50px auto;
+}
+.card input {
+  display: block;
+  margin: 6px 0 18px;
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 8px;
+}
+.err {
+  color: #ed794c;
+}
+#chart {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 15px 0;
+    gap: 10px;
+  }
+  .links {
+    order: 3;
+    width: 100%;
+    gap: 18px;
+    overflow: auto;
+    padding-bottom: 6px;
+    white-space: nowrap;
+  }
+  .features,
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    gap: 8px;
+  }
+}
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 11vw;
+  }
+  .brain {
+    max-width: 440px;
+    width: 100%;
+    margin: auto;
+  }
+  .actions {
+    gap: 8px;
+  }
+  .actions .btn {
+    padding: 12px;
+  }
+  .box {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn,
+  .features a {
+    transition:
+      transform 0.2s,
+      border-color 0.2s;
+  }
+  main {
+    animation: enter 0.5s ease-out;
+  }
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(7px);
+    }
+  }
+}
+
+/* Local account and setup controls */
+.logout-form { margin: 0; display: inline-flex; }
+.logout-form button { color: var(--soft); font-size: 14px; padding: 0; }
+.logout-form button:hover { color: var(--blue); }
+.user-greeting { color: var(--mint); font-size: 13px; white-space: nowrap; }
+.ok { color: var(--mint); }
+.box form { margin-top: 18px; }
+.box code, .notice code { overflow-wrap: anywhere; }
